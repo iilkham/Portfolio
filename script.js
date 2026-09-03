@@ -110,16 +110,21 @@ function showPrev() {
     updateModal();
 }
 
+// 👇 ИСПРАВЛЕННЫЙ БЛОК 👇
 demoButtons.forEach(btn => {
     btn.addEventListener('click', (e) => {
-        e.preventDefault();
         const imagesAttr = btn.getAttribute('data-images');
+        
+        // Блокируем переход по ссылке ТОЛЬКО если это кнопка с галереей
         if (imagesAttr) {
+            e.preventDefault();
             const images = imagesAttr.split(',').map(s => s.trim()).filter(s => s);
             if (images.length > 0) {
                 openModal(images);
             }
         }
+        // Если data-images нет, e.preventDefault() не вызывается, 
+        // и браузер спокойно переходит по ссылке из href
     });
 });
 

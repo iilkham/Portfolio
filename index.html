@@ -29,7 +29,7 @@
 
     <section class="hero" id="home">
         <div class="container hero-content">
-            <p class="hero-greeting">Привет, я 👋</p>
+            <p class="hero-greeting">Привет, я </p>
             <h1 class="hero-name">Ильхам Кошкарбаев</h1>
             <h2 class="hero-title">Software Engineer</h2>
             <p class="hero-description">
@@ -55,7 +55,7 @@
                 <a href="https://www.linkedin.com/in/ilkham-koshkarbaev" target="_blank" aria-label="LinkedIn">
                     <i class="fab fa-linkedin"></i>
                 </a>
-                <a href="mailto:ilkhamkoshkarbaev2004@gmail.com" aria-label="Email">
+                <a href="ilkhamkoshkarbaev2004@gmail.com" aria-label="Gmail">
                     <i class="fas fa-envelope"></i>
                 </a>
             </div>
@@ -83,8 +83,8 @@
                     </p>
                     <div class="about-stats">
                         <div class="stat">
-                            <div class="stat-number">4+</div>
-                            <div class="stat-label">проекта</div>
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">проектов</div>
                         </div>
                         <div class="stat">
                             <div class="stat-number">5+</div>
@@ -187,6 +187,31 @@
                 <article class="project-card">
                     <div class="project-image">
                         <div class="project-placeholder">
+                            <i class="fas fa-calendar-check"></i>
+                            <span>Booking</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span>React</span><span>Laravel</span><span>MySQL</span><span>Vercel</span><span>Railway</span>
+                        </div>
+                        <h3>Booking System — Full-Stack</h3>
+                        <p>
+                            Полнофункциональная система бронирования услуг с админ-панелью. 
+                            Реализовал аутентификацию (Laravel Sanctum), REST API, 
+                            кросс-доменный CORS между Vercel и Railway. 
+                            Деплой на облачных платформах с CI/CD.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/iilkham/Booking-System" target="_blank"><i class="fab fa-github"></i> Код</a>
+                            <a href="https://booking-system-alpha-gules.vercel.app" target="_blank" class="demo-btn"><i class="fas fa-external-link-alt"></i> Демо</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
                             <i class="fas fa-utensils"></i>
                             <span>EVOS</span>
                         </div>
@@ -203,7 +228,7 @@
                         </p>
                         <div class="project-links">
                             <a href="https://github.com/iilkham/evos" target="_blank"><i class="fab fa-github"></i> Код</a>
-                            <a href="#" class="demo-btn" data-images="images/evos-screenshot.png"><i class="fas fa-image"></i> Демо</a>
+                            <a href="#" class="demo-btn" data-images="images/evos1.png, images/evos2.png, images/evos3.png, images/evos4.png, images/evos5.png, images/evos6.png, images/evos7.png"><i class="fas fa-image"></i> Демо</a>
                         </div>
                     </div>
                 </article>
@@ -212,22 +237,26 @@
                     <div class="project-image">
                         <div class="project-placeholder">
                             <i class="fas fa-newspaper"></i>
-                            <span>News</span>
+                            <span>QQ XABAR</span>
                         </div>
                     </div>
                     <div class="project-body">
                         <div class="project-tags">
-                            <span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span>
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Fetch API</span><span>LocalStorage</span>
                         </div>
-                        <h3>News Website</h3>
+                        <h3>QQ XABAR — News Portal</h3>
                         <p>
-                            Динамический новостной портал с интеграцией MySQL.
-                            Страницы со списком новостей и детальным просмотром статей,
-                            CRUD-операции через PHP, деплой на XAMPP.
+                            Полноценный фронтенд новостного портала. Реализовал мультиязычность (RU/UZ/KAA) 
+                            с сохранением настроек, виджет погоды через Fetch API (Open-Meteo), 
+                            фильтрацию и поиск новостей в реальном времени. Создал админ-панель 
+                            для добавления статей с сохранением состояния в LocalStorage.
                         </p>
                         <div class="project-links">
-                            <a href="#" target="_blank"><i class="fab fa-github"></i> Код</a>
-                            <a href="#" class="demo-btn" data-images="images/demos/news-1.png, images/demos/news-2.png"><i class="fas fa-image"></i> Демо</a>
+                            <a href="https://github.com/iilkham/qq-xabar" target="_blank">
+                                <i class="fab fa-github"></i> Код
+                            </a>
+                            <a href="#" class="demo-btn" data-images="images/qq-xabar-1.png, images/qq-xabar-2.png, images/qq-xabar-3.png, images/qq-xabar-4.png, images/qq-xabar-5.png, images/qq-xabar-6.png"><i class="fas fa-image"></i> Демо</a>
+                            </a>
                         </div>
                     </div>
                 </article>
@@ -300,7 +329,7 @@
                 <a href="mailto:ilkhamkoshkarbaev2004@gmail.com" class="contact-card">
                     <i class="fas fa-envelope"></i>
                     <div>
-                        <h4>Email</h4>
+                        <h4>Gmail</h4>
                         <p>ilkhamkoshkarbaev2004@gmail.com</p>
                     </div>
                 </a>
@@ -324,22 +353,22 @@
 
     <footer class="footer">
         <div class="container">
-            <p>© 2026 Ильхам Кошкарбаев. Сделано с ❤️ и чистым HTML/CSS/JS</p>
+            <p>© 2026 Ильхам Кошкарбаев.</p>
         </div>
     </footer>
 
     <div class="modal" id="imageModal">
-        <div class="modal-content">
-            <span class="close-modal">&times;</span>
-            <button class="modal-nav modal-prev"><i class="fas fa-chevron-left"></i></button>
-            <button class="modal-nav modal-next"><i class="fas fa-chevron-right"></i></button>
-            <img id="modalImage" src="" alt="Project Screenshot">
-            <div class="modal-counter">
-                <span id="currentSlide">1</span> / <span id="totalSlides">1</span>
-            </div>
-            <div class="modal-dots" id="modalDots"></div>
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <button class="modal-nav modal-prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="modal-nav modal-next"><i class="fas fa-chevron-right"></i></button>
+        <img id="modalImage" src="" alt="Project Screenshot">
+        <div class="modal-counter">
+            <span id="currentSlide">1</span> / <span id="totalSlides">1</span>
         </div>
+        <div class="modal-dots" id="modalDots"></div>
     </div>
+</div>
 
     <script src="script.js"></script>
 </body>
